@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* हल्का बैकग्राउंड */
+    color: #333;
+    line-height: 1.6;
+}
+
+
+.header {
+    background-color: yellowgreen; /* नीला बैकग्राउंड */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    margin-bottom: 5px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    /* ग्रिड लेआउट - दो कॉलम */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px;
+}
+
+
+.link-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.link-card h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+
+.link-card ul {
+    list-style: none; /* बुलेट पॉइंट हटाना */
+    padding: 0;
+}
+
+.link-card li {
+    margin-bottom: 10px;
+    padding: 5px 0;
+    border-bottom: 1px dashed #ccc;
+}
+
+
+.link-card a {
+    text-decoration: none; /* अंडरलाइन हटाना */
+    color: #28a745; /* हरा रंग */
+    font-weight: bold;
+    display: block; /* पूरे एरिया पर क्लिक करने योग्य */
+    transition: color 0.3s;
+}
+
+.link-card a:hover {
+    color: #0056b3; /* माउस ओवर पर गहरा नीला */
+}
+
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 30px;
+}
